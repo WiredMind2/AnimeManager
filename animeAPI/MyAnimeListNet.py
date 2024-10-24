@@ -15,6 +15,7 @@ from .APIUtils import APIUtils, Anime, Character
 
 class MyAnimeListNetWrapper(APIUtils):
 	def __init__(self, tokenPath='token.json'):
+		raise NotImplementedError
 		super().__init__()
 		self.CLIENT_ID = '12811732694cf9a5ce1eff0694af5dc8'
 		self.CLIENT_SECRET = 'REMOVED_EXPOSED_CREDENTIAL'
